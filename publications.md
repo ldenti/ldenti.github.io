@@ -1,7 +1,7 @@
 # Publications
 
 1. <i class="ai ai-open-access ai-2x"/> L. Denti, T. Krannich, T. Vinař, R. Chikhi, P. Bonizzoni, B. Brejová, F. Hormozdiari\\
-** Anyone can be the best depending on how structural variant callers are evaluated**\\
+**Anyone can be the best depending on how structural variant callers are evaluated**\\
 *Nature Communications (2026)* <a class="ai ai-doi ai-lg" href="https://doi.org/10.1038/s41467-026-79601-7" style="text-decoration:none; color:inherit;"/>
 
 1. <i class="ai ai-open-access ai-2x"/> D. Andrukhovskyi, M. Madzin, L. Denti, T. Vinař, B. Brejová\\
