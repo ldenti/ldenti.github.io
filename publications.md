@@ -1,5 +1,9 @@
 # Publications
 
+1. <i class="ai ai-open-access ai-2x"/> L. Denti, T. Krannich, T. Vinař, R. Chikhi, P. Bonizzoni, B. Brejová, F. Hormozdiari\\
+** Anyone can be the best depending on how structural variant callers are evaluated**\\
+*Nature Communications (2026)* <a class="ai ai-doi ai-lg" href="https://doi.org/10.1038/s41467-026-79601-7" style="text-decoration:none; color:inherit;"/>
+
 1. <i class="ai ai-open-access ai-2x"/> D. Andrukhovskyi, M. Madzin, L. Denti, T. Vinař, B. Brejová\\
 **Efficient Algorithms for Pangenome Personalization**\\
 *WABI Proceedings (2026)* <a class="ai ai-doi ai-lg" href="https://doi.org/10.4230/LIPIcs.WABI.2026.8" style="text-decoration:none; color:inherit;"/>
@@ -27,10 +31,6 @@
 1. <i class="ai ai-biorxiv ai-2x"/> L. Denti, P. Bonizzoni, B. Brejová, R. Chikhi, T. Krannich, T. Vinař, F. Hormozdiari\\
 **Pangenome graph augmentation from unassembled long reads**\\
 *bioRxiv (2025)* <a class="ai ai-doi ai-lg" href="https://doi.org/10.1101/2025.02.07.637057" style="text-decoration:none; color:inherit;"/>
-
-1. <i class="ai ai-biorxiv ai-2x"/> L. Denti, T. Krannich, T. Vinař, R. Chikhi, P. Bonizzoni, B. Brejová, F. Hormozdiari\\
-**Anyone can be the best: Impact of diverse methodologies on the evaluation of structural variant callers**\\
-*bioRxiv (2025)* <a class="ai ai-doi ai-lg" href="https://doi.org/10.1101/2025.08.28.672546" style="text-decoration:none; color:inherit;"/>
 
 1. <i class="ai ai-biorxiv ai-2x"/> J. Avila Cartes, S. Ciccolella, L. Denti, R. Dandinasivara, G. Della Vedova, P. Bonizzoni, A. Schönhuth\\
 **PanSpace: Fast and Scalable Indexing for Massive Bacterial Databases**\\
